@@ -1,29 +1,29 @@
-# Životinjsko carstvo
 **Životinjsko carstvo** dijelimo na kralježnjake i beskralježnjake
 
-## Kralježnjaci
+# Kralježnjaci
 Kralježnjaci su bića koja imaju koštani kostur.
 
-### Dijelovi tijela kralježnjaka
+## Dijelovi tijela kralježnjaka
 Tijelo kralježnjaka sastoji se od:
 * glave
 * trupa
 * repa
 
-## Beskralježnjaci
+# Beskralježnjaci
 Beskralježnjake čine sve životinje koje nemaju koštanu kralježnicu.
 
-### Stupanj organizacije beskralježnjaka
+## Stupanj organizacije beskralježnjaka
 Prema stupnju organizacije beskralježnjaka možemo ih podijeliti u dva podcarstva:
 1. Praživotinje (_Protozoa_)
 2. Stanične životinje
- * životinje slabo razvijena tkiva
- * spužve
- * prave tkivne životinje
 
+### Stanične životinje dijelimo na tri grupe:
+* životinje slabo razvijena tkiva
+* spužve
+* prave tkivne životinje
 ***
 
-## Tablica vodozemaca i gmazova
+# Tablica vodozemaca i gmazova
 Ime vrste | Razred | Red
 -|-|-
 Poskok | gmaz | ljuskaš
