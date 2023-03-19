@@ -7,7 +7,8 @@ Kralježnjaci su bića koja imaju koštani kostur.
 Tijelo kralježnjaka sastoji se od:
 * glave
 * trupa
-* repa
+* repa <br/>
+[Dijelovi tijela kralježnjaka](https://edutorij.e-skole.hr/share/proxy/alfresco-noauth/edutorij/api/proxy-guest/c22bacc6-4a87-450d-9dc0-2acf43ade625/biologija-7/m05/j05/index.html)
 
 # Beskralježnjaci
 Beskralježnjake čine sve životinje koje nemaju koštanu kralježnicu.
